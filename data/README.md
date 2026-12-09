@@ -21,4 +21,3 @@ Each article contains:
 
 
 The dataset is used for keyword and exact phrase search.
-
