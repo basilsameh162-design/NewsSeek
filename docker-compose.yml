@@ -1,0 +1,8 @@
+services:
+  newsseek:
+    build: .
+    container_name: newsseek
+    working_dir: /app
+    volumes:
+      - .:/app
+    command: ["python", "--version"]
