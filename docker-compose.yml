@@ -1,4 +1,4 @@
-services:
+ services:
   newsseek:
     build: .
     container_name: newsseek
