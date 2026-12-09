@@ -1,5 +1,3 @@
-﻿
-
 # NewsSeek
 
 
@@ -218,7 +216,7 @@ python -m src.serial.search_engine
 
 - [ ] Performance benchmarking.
 
-- [ ] Speedup analysis.
+- [ ] Speedup analysis..
 
 
 
